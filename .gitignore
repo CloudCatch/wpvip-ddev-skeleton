@@ -1,0 +1,10 @@
+# VIP platform mu-plugins (clone via bin/vip-setup.sh; do not commit)
+/mu-plugins/
+
+# WordPress core + generated runtime (see config/wp-config.php template)
+/wordpress/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
